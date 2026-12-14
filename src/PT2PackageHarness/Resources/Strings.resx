@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true"><xsd:complexType><xsd:choice maxOccurs="unbounded">
+      <xsd:element name="data"><xsd:complexType><xsd:sequence>
+        <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+        <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" /></xsd:sequence>
+        <xsd:attribute name="name" type="xsd:string" use="required" /><xsd:attribute name="type" type="xsd:string" />
+        <xsd:attribute name="mimetype" type="xsd:string" /><xsd:attribute ref="xml:space" /></xsd:complexType></xsd:element>
+    </xsd:choice></xsd:complexType></xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="  (filters packages and already loaded assets)" xml:space="preserve"><value>  (filters packages and already loaded assets)</value></data>
+  <data name="  RuniaTale format: particles_&lt;effect&gt;.effect + particles_tex/*.png" xml:space="preserve"><value>  RuniaTale format: particles_&lt;effect&gt;.effect + particles_tex/*.png</value></data>
+  <data name="  The animation class (A–N) follows the weapon: the suggested sequence is picked when the weapon changes; all of them stay in the Anim selector." xml:space="preserve"><value>  The animation class (A–N) follows the weapon: the suggested sequence is picked when the weapon changes; all of them stay in the Anim selector.</value></data>
+  <data name=" (cancelled)" xml:space="preserve"><value> (cancelled)</value></data>
+  <data name=" (error: {0})" xml:space="preserve"><value> (error: {0})</value></data>
+  <data name="(no aging)" xml:space="preserve"><value>(no aging)</value></data>
+  <data name="(none)" xml:space="preserve"><value>(none)</value></data>
+  <data name=", {0} not drawn: {1}" xml:space="preserve"><value>, {0} not drawn: {1}</value></data>
+  <data name="Actors (StaticMesh)" xml:space="preserve"><value>Actors (StaticMesh)</value></data>
+  <data name="Aging +{0}: no effect class ({1})" xml:space="preserve"><value>Aging +{0}: no effect class ({1})</value></data>
+  <data name="Aging +{0}: surface layer {1} on {2} material(s)" xml:space="preserve"><value>Aging +{0}: surface layer {1} on {2} material(s)</value></data>
+  <data name="Aging +{0}: {1} effect(s), {2} emitter(s) not drawn ({3})." xml:space="preserve"><value>Aging +{0}: {1} effect(s), {2} emitter(s) not drawn ({3}).</value></data>
+  <data name="Aging failed: {0}" xml:space="preserve"><value>Aging failed: {0}</value></data>
+  <data name="Aging:" xml:space="preserve"><value>Aging:</value></data>
+  <data name="Animation" xml:space="preserve"><value>Animation</value></data>
+  <data name="Anti-portals" xml:space="preserve"><value>Anti-portals</value></data>
+  <data name="Bones" xml:space="preserve"><value>Bones</value></data>
+  <data name="Boots" xml:space="preserve"><value>Boots</value></data>
+  <data name="Bow" xml:space="preserve"><value>Bow</value></data>
+  <data name="Build character…" xml:space="preserve"><value>Build character…</value></data>
+  <data name="Build failed: {0}" xml:space="preserve"><value>Build failed: {0}</value></data>
+  <data name="Building character…" xml:space="preserve"><value>Building character…</value></data>
+  <data name="Building scene {0}…" xml:space="preserve"><value>Building scene {0}…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Character destination folder" xml:space="preserve"><value>Character destination folder</value></data>
+  <data name="Character exported to {0} ({1})" xml:space="preserve"><value>Character exported to {0} ({1})</value></data>
+  <data name="Character {0}  set={1}" xml:space="preserve"><value>Character {0}  set={1}</value></data>
+  <data name="Character {0}: {1} triangles, {2} bones." xml:space="preserve"><value>Character {0}: {1} triangles, {2} bones.</value></data>
+  <data name="Claws (pair)" xml:space="preserve"><value>Claws (pair)</value></data>
+  <data name="Collision" xml:space="preserve"><value>Collision</value></data>
+  <data name="Dagger" xml:space="preserve"><value>Dagger</value></data>
+  <data name="Data folder…" xml:space="preserve"><value>Data folder…</value></data>
+  <data name="Destination folder (.effect + particles_tex)" xml:space="preserve"><value>Destination folder (.effect + particles_tex)</value></data>
+  <data name="Destination folder (a subfolder is created per package)" xml:space="preserve"><value>Destination folder (a subfolder is created per package)</value></data>
+  <data name="Destination folder (all effects in the filter)" xml:space="preserve"><value>Destination folder (all effects in the filter)</value></data>
+  <data name="Effect:" xml:space="preserve"><value>Effect:</value></data>
+  <data name="Error: {0}" xml:space="preserve"><value>Error: {0}</value></data>
+  <data name="Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Export .effect…" xml:space="preserve"><value>Export .effect…</value></data>
+  <data name="Export all in filter…" xml:space="preserve"><value>Export all in filter…</value></data>
+  <data name="Export asset…" xml:space="preserve"><value>Export asset…</value></data>
+  <data name="Export character" xml:space="preserve"><value>Export character</value></data>
+  <data name="Export character (glTF)…" xml:space="preserve"><value>Export character (glTF)…</value></data>
+  <data name="Export destination folder" xml:space="preserve"><value>Export destination folder</value></data>
+  <data name="Export failed: {0}" xml:space="preserve"><value>Export failed: {0}</value></data>
+  <data name="Export package" xml:space="preserve"><value>Export package</value></data>
+  <data name="Export package…" xml:space="preserve"><value>Export package…</value></data>
+  <data name="Export scene…" xml:space="preserve"><value>Export scene…</value></data>
+  <data name="Exported: {0}" xml:space="preserve"><value>Exported: {0}</value></data>
+  <data name="Exported: {0} → {1}  ({2})" xml:space="preserve"><value>Exported: {0} → {1}  ({2})</value></data>
+  <data name="Exporting character…" xml:space="preserve"><value>Exporting character…</value></data>
+  <data name="Exporting {0}/{1} ({2} failed)…" xml:space="preserve"><value>Exporting {0}/{1} ({2} failed)…</value></data>
+  <data name="Exporting {0}/{1}…" xml:space="preserve"><value>Exporting {0}/{1}…</value></data>
+  <data name="Exporting {0}…" xml:space="preserve"><value>Exporting {0}…</value></data>
+  <data name="Face" xml:space="preserve"><value>Face</value></data>
+  <data name="Failed: {0}" xml:space="preserve"><value>Failed: {0}</value></data>
+  <data name="Filter:" xml:space="preserve"><value>Filter:</value></data>
+  <data name="Fit" xml:space="preserve"><value>Fit</value></data>
+  <data name="Gloves" xml:space="preserve"><value>Gloves</value></data>
+  <data name="Greatsword" xml:space="preserve"><value>Greatsword</value></data>
+  <data name="Hair" xml:space="preserve"><value>Hair</value></data>
+  <data name="Hammer/axe" xml:space="preserve"><value>Hammer/axe</value></data>
+  <data name="Head/helmet" xml:space="preserve"><value>Head/helmet</value></data>
+  <data name="Javelin" xml:space="preserve"><value>Javelin</value></data>
+  <data name="Keys: R S W I H F A N P space (Shift = reverse)" xml:space="preserve"><value>Keys: R S W I H F A N P space (Shift = reverse)</value></data>
+  <data name="Left button: rotate · right/middle: pan · wheel: zoom · double-click: frame" xml:space="preserve"><value>Left button: rotate · right/middle: pan · wheel: zoom · double-click: frame</value></data>
+  <data name="Left hand:" xml:space="preserve"><value>Left hand:</value></data>
+  <data name="Legs" xml:space="preserve"><value>Legs</value></data>
+  <data name="Load 3D scene" xml:space="preserve"><value>Load 3D scene</value></data>
+  <data name="Loading effects…" xml:space="preserve"><value>Loading effects…</value></data>
+  <data name="Loading geometry…" xml:space="preserve"><value>Loading geometry…</value></data>
+  <data name="Loading race {0}…" xml:space="preserve"><value>Loading race {0}…</value></data>
+  <data name="Loading {0}…" xml:space="preserve"><value>Loading {0}…</value></data>
+  <data name="Mouse: drag rotates, wheel = zoom, right button = height." xml:space="preserve"><value>Mouse: drag rotates, wheel = zoom, right button = height.</value></data>
+  <data name="Nothing exportable in this package." xml:space="preserve"><value>Nothing exportable in this package.</value></data>
+  <data name="PT2 Data folder" xml:space="preserve"><value>PT2 Data folder</value></data>
+  <data name="PT2 game folder not found. Use --root &lt;game folder or Data&gt;, the PT2_GAME_DIR/PT2_DATA variable, or open PT2AssetsViewer and pick the folder (it is saved)." xml:space="preserve"><value>PT2 game folder not found. Use --root &lt;game folder or Data&gt;, the PT2_GAME_DIR/PT2_DATA variable, or open PT2AssetsViewer and pick the folder (it is saved).</value></data>
+  <data name="Package exported to {0}: {1} ok, {2} failed" xml:space="preserve"><value>Package exported to {0}: {1} ok, {2} failed</value></data>
+  <data name="Particle effects…" xml:space="preserve"><value>Particle effects…</value></data>
+  <data name="Particles use fixed world axes instead of rotating with the weapon's Aging bone" xml:space="preserve"><value>Particles use fixed world axes instead of rotating with the weapon's Aging bone</value></data>
+  <data name="Pause animation" xml:space="preserve"><value>Pause animation</value></data>
+  <data name="Priston2Effect.p not found (Bin)." xml:space="preserve"><value>Priston2Effect.p not found (Bin).</value></data>
+  <data name="Race" xml:space="preserve"><value>Race</value></data>
+  <data name="Race:" xml:space="preserve"><value>Race:</value></data>
+  <data name="Ready." xml:space="preserve"><value>Ready.</value></data>
+  <data name="Restart" xml:space="preserve"><value>Restart</value></data>
+  <data name="Right hand:" xml:space="preserve"><value>Right hand:</value></data>
+  <data name="Scene destination folder (OBJ + textures)" xml:space="preserve"><value>Scene destination folder (OBJ + textures)</value></data>
+  <data name="Scene exported: {0} files in {1}" xml:space="preserve"><value>Scene exported: {0} files in {1}</value></data>
+  <data name="Scene failed: {0}" xml:space="preserve"><value>Scene failed: {0}</value></data>
+  <data name="Scene {0} loaded ({1:N0} triangles)." xml:space="preserve"><value>Scene {0} loaded ({1:N0} triangles).</value></data>
+  <data name="Select the Data folder first." xml:space="preserve"><value>Select the Data folder first.</value></data>
+  <data name="Set (fills the pieces)" xml:space="preserve"><value>Set (fills the pieces)</value></data>
+  <data name="Set:" xml:space="preserve"><value>Set:</value></data>
+  <data name="Shield/orbital" xml:space="preserve"><value>Shield/orbital</value></data>
+  <data name="Shield/orbital goes in the left hand." xml:space="preserve"><value>Shield/orbital goes in the left hand.</value></data>
+  <data name="Spear" xml:space="preserve"><value>Spear</value></data>
+  <data name="Staff" xml:space="preserve"><value>Staff</value></data>
+  <data name="Sword" xml:space="preserve"><value>Sword</value></data>
+  <data name="Terrain" xml:space="preserve"><value>Terrain</value></data>
+  <data name="Textures" xml:space="preserve"><value>Textures</value></data>
+  <data name="The two-handed weapon was removed." xml:space="preserve"><value>The two-handed weapon was removed.</value></data>
+  <data name="Torso" xml:space="preserve"><value>Torso</value></data>
+  <data name="Trees (.spt)" xml:space="preserve"><value>Trees (.spt)</value></data>
+  <data name="WASD/QE: fly (Shift = fast)" xml:space="preserve"><value>WASD/QE: fly (Shift = fast)</value></data>
+  <data name="Wand" xml:space="preserve"><value>Wand</value></data>
+  <data name="Weapon" xml:space="preserve"><value>Weapon</value></data>
+  <data name="Weapon model" xml:space="preserve"><value>Weapon model</value></data>
+  <data name="cannot play: {0}" xml:space="preserve"><value>cannot play: {0}</value></data>
+  <data name="loading…" xml:space="preserve"><value>loading…</value></data>
+  <data name="max:" xml:space="preserve"><value>max:</value></data>
+  <data name="no compatible mesh in this package" xml:space="preserve"><value>no compatible mesh in this package</value></data>
+  <data name="no decoder for format: {0}" xml:space="preserve"><value>no decoder for format: {0}</value></data>
+  <data name="selection: " xml:space="preserve"><value>selection: </value></data>
+  <data name="ukx_{0}.ptk not found" xml:space="preserve"><value>ukx_{0}.ptk not found</value></data>
+  <data name="world axes" xml:space="preserve"><value>world axes</value></data>
+  <data name="{0} assets will be exported to {1}. Continue?" xml:space="preserve"><value>{0} assets will be exported to {1}. Continue?</value></data>
+  <data name="{0} effect(s) exported to {1}" xml:space="preserve"><value>{0} effect(s) exported to {1}</value></data>
+  <data name="{0} effect(s) of {1}" xml:space="preserve"><value>{0} effect(s) of {1}</value></data>
+  <data name="{0} is two-handed: the other hand was cleared." xml:space="preserve"><value>{0} is two-handed: the other hand was cleared.</value></data>
+  <data name="{0} not found" xml:space="preserve"><value>{0} not found</value></data>
+  <data name="{0} packages in {1}" xml:space="preserve"><value>{0} packages in {1}</value></data>
+  <data name="{0}: {1:N0} triangles, {2} materials" xml:space="preserve"><value>{0}: {1:N0} triangles, {2} materials</value></data>
+  <data name="{0}: {1} emitter(s)" xml:space="preserve"><value>{0}: {1} emitter(s)</value></data>
+  <data name="■ Stop" xml:space="preserve"><value>■ Stop</value></data>
+  <data name="▶ Play" xml:space="preserve"><value>▶ Play</value></data>
+  <data name="(no piece)" xml:space="preserve"><value>(no piece)</value></data>
+</root>

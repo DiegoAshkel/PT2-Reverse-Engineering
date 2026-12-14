@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PT2AssetsViewer/PT2AssetsViewer.csproj" />
+    <Project Path="src/PT2AssetsViewerMG/PT2AssetsViewerMG.csproj" />
+    <Project Path="src/PT2PackageHarness/PT2PackageHarness.csproj" />
+    <Project Path="src/PT2Tests/PT2Tests.csproj" />
+    <Project Path="src/PT2TreeGen/PT2TreeGen.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>PT2AssetsViewer</RootNamespace>
+    <AssemblyName>PT2AssetsViewer</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="PT2PackageHarness" />
+    <ProjectReference Include="..\PT2PackageHarness\PT2PackageHarness.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+﻿PT2 runtime memory snapshot
+Timestamp: 2026-12-11T13:58:31.3201141-03:00
+PID: 8520
+Image: D:\Games\PT2\Bin\PT2.exe
+ModuleBase: 0x400000
+SizeOfImage esperado: 0x50C000
+PRISTONI: RVA 0x6D000, Size 0x2EE000
+Bootstrap candidates are observational only; neither RVA is asserted to be the final OEP.
+System.Object[]
+CommandLine: "D:\Games\PT2\Bin\PT2.exe" -CONNECT="192.198.82.198:7300" -LE -SEED=BA0EC36E45BE37134525509A05317614
+
+Loaded modules:
+System.Object[]
